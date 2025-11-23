@@ -1,0 +1,2646 @@
+{
+  "nodes": [
+    {
+      "id": "DEL",
+      "label": "Delhi"
+    },
+    {
+      "id": "BOM",
+      "label": "Mumbai"
+    },
+    {
+      "id": "BLR",
+      "label": "Bengaluru"
+    },
+    {
+      "id": "HYD",
+      "label": "Hyderabad"
+    },
+    {
+      "id": "MAA",
+      "label": "Chennai"
+    },
+    {
+      "id": "CCU",
+      "label": "Kolkata"
+    },
+    {
+      "id": "AMD",
+      "label": "Ahmedabad"
+    },
+    {
+      "id": "PNQ",
+      "label": "Pune"
+    },
+    {
+      "id": "GOI",
+      "label": "Goa"
+    },
+    {
+      "id": "COK",
+      "label": "Cochin"
+    },
+    {
+      "id": "TRV",
+      "label": "Trivandrum"
+    },
+    {
+      "id": "IXM",
+      "label": "Madurai"
+    },
+    {
+      "id": "TRZ",
+      "label": "Tiruchirappalli"
+    },
+    {
+      "id": "VGA",
+      "label": "Vijayawada"
+    },
+    {
+      "id": "VTZ",
+      "label": "Visakhapatnam"
+    },
+    {
+      "id": "NAG",
+      "label": "Nagpur"
+    },
+    {
+      "id": "RPR",
+      "label": "Raipur"
+    },
+    {
+      "id": "BHO",
+      "label": "Bhopal"
+    },
+    {
+      "id": "LKO",
+      "label": "Lucknow"
+    },
+    {
+      "id": "ATQ",
+      "label": "Amritsar"
+    },
+    {
+      "id": "JAI",
+      "label": "Jaipur"
+    },
+    {
+      "id": "UDR",
+      "label": "Udaipur"
+    },
+    {
+      "id": "IDR",
+      "label": "Indore"
+    },
+    {
+      "id": "PAT",
+      "label": "Patna"
+    },
+    {
+      "id": "RNC",
+      "label": "Ranchi"
+    },
+    {
+      "id": "GAY",
+      "label": "Gaya"
+    },
+    {
+      "id": "IXB",
+      "label": "Bagdogra"
+    },
+    {
+      "id": "IMF",
+      "label": "Imphal"
+    },
+    {
+      "id": "GAU",
+      "label": "Guwahati"
+    },
+    {
+      "id": "DIB",
+      "label": "Dibrugarh"
+    },
+    {
+      "id": "SXR",
+      "label": "Srinagar"
+    },
+    {
+      "id": "IXJ",
+      "label": "Jammu"
+    },
+    {
+      "id": "IXC",
+      "label": "Chandigarh"
+    },
+    {
+      "id": "BDQ",
+      "label": "Vadodara"
+    },
+    {
+      "id": "STV",
+      "label": "Surat"
+    },
+    {
+      "id": "IXE",
+      "label": "Mangalore"
+    },
+    {
+      "id": "HBX",
+      "label": "Hubli"
+    },
+    {
+      "id": "IXG",
+      "label": "Belgaum"
+    },
+    {
+      "id": "IXZ",
+      "label": "Port Blair"
+    },
+    {
+      "id": "BBI",
+      "label": "Bhubaneswar"
+    },
+    {
+      "id": "JRH",
+      "label": "Jorhat"
+    },
+    {
+      "id": "IXA",
+      "label": "Agartala"
+    },
+    {
+      "id": "DHM",
+      "label": "Dharamshala"
+    },
+    {
+      "id": "GWL",
+      "label": "Gwalior"
+    },
+    {
+      "id": "IXD",
+      "label": "Prayagraj"
+    },
+    {
+      "id": "VNS",
+      "label": "Varanasi"
+    },
+    {
+      "id": "JDH",
+      "label": "Jodhpur"
+    },
+    {
+      "id": "HJR",
+      "label": "Khajuraho"
+    },
+    {
+      "id": "BKB",
+      "label": "Bikaner"
+    },
+    {
+      "id": "SHL",
+      "label": "Shillong"
+    },
+    {
+      "id": "DMU",
+      "label": "Dimapur"
+    },
+    {
+      "id": "TEZ",
+      "label": "Tezpur"
+    },
+    {
+      "id": "TIR",
+      "label": "Tirupati"
+    },
+    {
+      "id": "RAJ",
+      "label": "Rajkot"
+    },
+    {
+      "id": "BHJ",
+      "label": "Bhuj"
+    },
+    {
+      "id": "IXU",
+      "label": "Aurangabad"
+    },
+    {
+      "id": "NDC",
+      "label": "Nanded"
+    },
+    {
+      "id": "BUP",
+      "label": "Bathinda"
+    },
+    {
+      "id": "RJA",
+      "label": "Rajahmundry"
+    },
+    {
+      "id": "SLV",
+      "label": "Shimla"
+    }
+  ],
+  "edges": [
+    {
+      "source": "DEL",
+      "target": "BOM",
+      "distance": 1210,
+      "demand": 0.79,
+      "revenue": 12.5,
+      "cost": 10.4,
+      "cancelRate": 0.079,
+      "co2": 7.2
+    },
+    {
+      "source": "BOM",
+      "target": "DEL",
+      "distance": 1176,
+      "demand": 0.9,
+      "revenue": 13.1,
+      "cost": 8.2,
+      "cancelRate": 0.085,
+      "co2": 6.66
+    },
+    {
+      "source": "DEL",
+      "target": "BLR",
+      "distance": 1638,
+      "demand": 0.77,
+      "revenue": 17.5,
+      "cost": 12.8,
+      "cancelRate": 0.044,
+      "co2": 6.57
+    },
+    {
+      "source": "BLR",
+      "target": "DEL",
+      "distance": 1773,
+      "demand": 0.92,
+      "revenue": 18.2,
+      "cost": 11.8,
+      "cancelRate": 0.064,
+      "co2": 7.2
+    },
+    {
+      "source": "DEL",
+      "target": "HYD",
+      "distance": 1179,
+      "demand": 0.89,
+      "revenue": 12.0,
+      "cost": 8.4,
+      "cancelRate": 0.046,
+      "co2": 6.42
+    },
+    {
+      "source": "HYD",
+      "target": "DEL",
+      "distance": 1267,
+      "demand": 0.89,
+      "revenue": 11.3,
+      "cost": 7.2,
+      "cancelRate": 0.031,
+      "co2": 6.63
+    },
+    {
+      "source": "DEL",
+      "target": "MAA",
+      "distance": 2100,
+      "demand": 0.87,
+      "revenue": 23.2,
+      "cost": 17.0,
+      "cancelRate": 0.051,
+      "co2": 9.55
+    },
+    {
+      "source": "MAA",
+      "target": "DEL",
+      "distance": 2030,
+      "demand": 0.89,
+      "revenue": 20.8,
+      "cost": 14.3,
+      "cancelRate": 0.067,
+      "co2": 10.1
+    },
+    {
+      "source": "DEL",
+      "target": "CCU",
+      "distance": 1364,
+      "demand": 0.87,
+      "revenue": 13.7,
+      "cost": 10.4,
+      "cancelRate": 0.021,
+      "co2": 6.28
+    },
+    {
+      "source": "CCU",
+      "target": "DEL",
+      "distance": 1391,
+      "demand": 0.75,
+      "revenue": 12.6,
+      "cost": 9.3,
+      "cancelRate": 0.021,
+      "co2": 7.64
+    },
+    {
+      "source": "BOM",
+      "target": "BLR",
+      "distance": 820,
+      "demand": 0.74,
+      "revenue": 8.7,
+      "cost": 6.8,
+      "cancelRate": 0.078,
+      "co2": 4.6
+    },
+    {
+      "source": "BLR",
+      "target": "BOM",
+      "distance": 901,
+      "demand": 0.72,
+      "revenue": 7.3,
+      "cost": 5.0,
+      "cancelRate": 0.084,
+      "co2": 5.16
+    },
+    {
+      "source": "BOM",
+      "target": "HYD",
+      "distance": 629,
+      "demand": 0.84,
+      "revenue": 7.0,
+      "cost": 5.1,
+      "cancelRate": 0.028,
+      "co2": 2.54
+    },
+    {
+      "source": "HYD",
+      "target": "BOM",
+      "distance": 657,
+      "demand": 0.78,
+      "revenue": 6.9,
+      "cost": 5.8,
+      "cancelRate": 0.084,
+      "co2": 2.75
+    },
+    {
+      "source": "BOM",
+      "target": "MAA",
+      "distance": 977,
+      "demand": 0.91,
+      "revenue": 10.7,
+      "cost": 7.8,
+      "cancelRate": 0.048,
+      "co2": 4.51
+    },
+    {
+      "source": "MAA",
+      "target": "BOM",
+      "distance": 996,
+      "demand": 0.78,
+      "revenue": 8.8,
+      "cost": 6.8,
+      "cancelRate": 0.028,
+      "co2": 5.0
+    },
+    {
+      "source": "BOM",
+      "target": "CCU",
+      "distance": 1891,
+      "demand": 0.93,
+      "revenue": 21.9,
+      "cost": 17.2,
+      "cancelRate": 0.077,
+      "co2": 8.46
+    },
+    {
+      "source": "CCU",
+      "target": "BOM",
+      "distance": 1832,
+      "demand": 0.74,
+      "revenue": 18.7,
+      "cost": 15.7,
+      "cancelRate": 0.066,
+      "co2": 7.98
+    },
+    {
+      "source": "BLR",
+      "target": "HYD",
+      "distance": 569,
+      "demand": 0.89,
+      "revenue": 6.5,
+      "cost": 5.1,
+      "cancelRate": 0.051,
+      "co2": 3.33
+    },
+    {
+      "source": "HYD",
+      "target": "BLR",
+      "distance": 585,
+      "demand": 0.84,
+      "revenue": 6.3,
+      "cost": 5.2,
+      "cancelRate": 0.064,
+      "co2": 2.52
+    },
+    {
+      "source": "BLR",
+      "target": "MAA",
+      "distance": 346,
+      "demand": 0.72,
+      "revenue": 3.1,
+      "cost": 2.3,
+      "cancelRate": 0.024,
+      "co2": 1.73
+    },
+    {
+      "source": "MAA",
+      "target": "BLR",
+      "distance": 347,
+      "demand": 0.78,
+      "revenue": 2.9,
+      "cost": 2.5,
+      "cancelRate": 0.025,
+      "co2": 1.99
+    },
+    {
+      "source": "BLR",
+      "target": "CCU",
+      "distance": 1432,
+      "demand": 0.91,
+      "revenue": 15.3,
+      "cost": 10.9,
+      "cancelRate": 0.059,
+      "co2": 8.0
+    },
+    {
+      "source": "CCU",
+      "target": "BLR",
+      "distance": 1386,
+      "demand": 0.92,
+      "revenue": 16.4,
+      "cost": 12.4,
+      "cancelRate": 0.043,
+      "co2": 6.86
+    },
+    {
+      "source": "HYD",
+      "target": "MAA",
+      "distance": 465,
+      "demand": 0.74,
+      "revenue": 3.9,
+      "cost": 3.4,
+      "cancelRate": 0.044,
+      "co2": 2.53
+    },
+    {
+      "source": "MAA",
+      "target": "HYD",
+      "distance": 477,
+      "demand": 0.83,
+      "revenue": 4.4,
+      "cost": 3.3,
+      "cancelRate": 0.051,
+      "co2": 2.4
+    },
+    {
+      "source": "HYD",
+      "target": "CCU",
+      "distance": 1462,
+      "demand": 0.74,
+      "revenue": 13.3,
+      "cost": 10.1,
+      "cancelRate": 0.044,
+      "co2": 7.6
+    },
+    {
+      "source": "CCU",
+      "target": "HYD",
+      "distance": 1544,
+      "demand": 0.9,
+      "revenue": 13.7,
+      "cost": 8.9,
+      "cancelRate": 0.067,
+      "co2": 7.05
+    },
+    {
+      "source": "MAA",
+      "target": "CCU",
+      "distance": 1702,
+      "demand": 0.88,
+      "revenue": 20.5,
+      "cost": 16.6,
+      "cancelRate": 0.043,
+      "co2": 8.79
+    },
+    {
+      "source": "CCU",
+      "target": "MAA",
+      "distance": 1600,
+      "demand": 0.74,
+      "revenue": 18.4,
+      "cost": 15.2,
+      "cancelRate": 0.047,
+      "co2": 8.31
+    },
+    {
+      "source": "DEL",
+      "target": "NAG",
+      "distance": 818,
+      "demand": 0.93,
+      "revenue": 8.4,
+      "cost": 6.5,
+      "cancelRate": 0.077,
+      "co2": 4.37
+    },
+    {
+      "source": "NAG",
+      "target": "DEL",
+      "distance": 891,
+      "demand": 0.91,
+      "revenue": 10.1,
+      "cost": 7.4,
+      "cancelRate": 0.065,
+      "co2": 4.32
+    },
+    {
+      "source": "BOM",
+      "target": "NAG",
+      "distance": 681,
+      "demand": 0.79,
+      "revenue": 6.1,
+      "cost": 4.3,
+      "cancelRate": 0.086,
+      "co2": 3.39
+    },
+    {
+      "source": "NAG",
+      "target": "BOM",
+      "distance": 649,
+      "demand": 0.76,
+      "revenue": 5.5,
+      "cost": 4.6,
+      "cancelRate": 0.027,
+      "co2": 3.6
+    },
+    {
+      "source": "HYD",
+      "target": "NAG",
+      "distance": 463,
+      "demand": 0.91,
+      "revenue": 4.1,
+      "cost": 2.8,
+      "cancelRate": 0.074,
+      "co2": 1.97
+    },
+    {
+      "source": "NAG",
+      "target": "HYD",
+      "distance": 401,
+      "demand": 0.79,
+      "revenue": 4.5,
+      "cost": 3.7,
+      "cancelRate": 0.077,
+      "co2": 1.74
+    },
+    {
+      "source": "CCU",
+      "target": "GAU",
+      "distance": 953,
+      "demand": 0.81,
+      "revenue": 10.3,
+      "cost": 7.2,
+      "cancelRate": 0.051,
+      "co2": 4.35
+    },
+    {
+      "source": "GAU",
+      "target": "CCU",
+      "distance": 960,
+      "demand": 0.89,
+      "revenue": 10.2,
+      "cost": 7.1,
+      "cancelRate": 0.077,
+      "co2": 4.74
+    },
+    {
+      "source": "GAU",
+      "target": "IMF",
+      "distance": 497,
+      "demand": 0.91,
+      "revenue": 6.1,
+      "cost": 5.1,
+      "cancelRate": 0.052,
+      "co2": 2.27
+    },
+    {
+      "source": "IMF",
+      "target": "GAU",
+      "distance": 513,
+      "demand": 0.8,
+      "revenue": 6.1,
+      "cost": 5.0,
+      "cancelRate": 0.076,
+      "co2": 2.19
+    },
+    {
+      "source": "GAU",
+      "target": "DIB",
+      "distance": 452,
+      "demand": 0.76,
+      "revenue": 5.1,
+      "cost": 4.0,
+      "cancelRate": 0.027,
+      "co2": 2.58
+    },
+    {
+      "source": "DIB",
+      "target": "GAU",
+      "distance": 421,
+      "demand": 0.91,
+      "revenue": 4.9,
+      "cost": 3.3,
+      "cancelRate": 0.083,
+      "co2": 1.81
+    },
+    {
+      "source": "GAU",
+      "target": "IXB",
+      "distance": 490,
+      "demand": 0.81,
+      "revenue": 4.5,
+      "cost": 3.3,
+      "cancelRate": 0.044,
+      "co2": 1.99
+    },
+    {
+      "source": "IXB",
+      "target": "GAU",
+      "distance": 450,
+      "demand": 0.71,
+      "revenue": 4.0,
+      "cost": 3.6,
+      "cancelRate": 0.046,
+      "co2": 1.83
+    },
+    {
+      "source": "BOM",
+      "target": "AMD",
+      "distance": 310,
+      "demand": 0.79,
+      "revenue": 3.5,
+      "cost": 2.4,
+      "cancelRate": 0.04,
+      "co2": 1.75
+    },
+    {
+      "source": "AMD",
+      "target": "BOM",
+      "distance": 279,
+      "demand": 0.69,
+      "revenue": 2.9,
+      "cost": 2.3,
+      "cancelRate": 0.02,
+      "co2": 1.16
+    },
+    {
+      "source": "BOM",
+      "target": "PNQ",
+      "distance": 430,
+      "demand": 0.58,
+      "revenue": 4.6,
+      "cost": 4.0,
+      "cancelRate": 0.05,
+      "co2": 2.39
+    },
+    {
+      "source": "PNQ",
+      "target": "BOM",
+      "distance": 427,
+      "demand": 0.53,
+      "revenue": 3.5,
+      "cost": 3.1,
+      "cancelRate": 0.064,
+      "co2": 1.76
+    },
+    {
+      "source": "BOM",
+      "target": "GOI",
+      "distance": 642,
+      "demand": 0.71,
+      "revenue": 6.3,
+      "cost": 4.6,
+      "cancelRate": 0.03,
+      "co2": 3.12
+    },
+    {
+      "source": "GOI",
+      "target": "BOM",
+      "distance": 674,
+      "demand": 0.67,
+      "revenue": 6.2,
+      "cost": 5.3,
+      "cancelRate": 0.026,
+      "co2": 4.01
+    },
+    {
+      "source": "BOM",
+      "target": "BDQ",
+      "distance": 271,
+      "demand": 0.83,
+      "revenue": 3.1,
+      "cost": 2.3,
+      "cancelRate": 0.021,
+      "co2": 1.56
+    },
+    {
+      "source": "BDQ",
+      "target": "BOM",
+      "distance": 263,
+      "demand": 0.47,
+      "revenue": 2.2,
+      "cost": 2.1,
+      "cancelRate": 0.045,
+      "co2": 1.09
+    },
+    {
+      "source": "BOM",
+      "target": "STV",
+      "distance": 457,
+      "demand": 0.76,
+      "revenue": 5.0,
+      "cost": 4.1,
+      "cancelRate": 0.043,
+      "co2": 1.87
+    },
+    {
+      "source": "STV",
+      "target": "BOM",
+      "distance": 474,
+      "demand": 0.64,
+      "revenue": 3.9,
+      "cost": 3.5,
+      "cancelRate": 0.053,
+      "co2": 2.56
+    },
+    {
+      "source": "BOM",
+      "target": "RAJ",
+      "distance": 784,
+      "demand": 0.56,
+      "revenue": 7.7,
+      "cost": 7.3,
+      "cancelRate": 0.023,
+      "co2": 3.45
+    },
+    {
+      "source": "RAJ",
+      "target": "BOM",
+      "distance": 911,
+      "demand": 0.73,
+      "revenue": 8.3,
+      "cost": 6.2,
+      "cancelRate": 0.048,
+      "co2": 5.13
+    },
+    {
+      "source": "BOM",
+      "target": "BHJ",
+      "distance": 719,
+      "demand": 0.59,
+      "revenue": 5.9,
+      "cost": 4.7,
+      "cancelRate": 0.075,
+      "co2": 4.12
+    },
+    {
+      "source": "BHJ",
+      "target": "BOM",
+      "distance": 633,
+      "demand": 0.57,
+      "revenue": 5.5,
+      "cost": 5.2,
+      "cancelRate": 0.072,
+      "co2": 3.66
+    },
+    {
+      "source": "BOM",
+      "target": "IXU",
+      "distance": 558,
+      "demand": 0.62,
+      "revenue": 5.6,
+      "cost": 4.4,
+      "cancelRate": 0.076,
+      "co2": 2.53
+    },
+    {
+      "source": "IXU",
+      "target": "BOM",
+      "distance": 586,
+      "demand": 0.48,
+      "revenue": 5.0,
+      "cost": 5.0,
+      "cancelRate": 0.033,
+      "co2": 2.69
+    },
+    {
+      "source": "BOM",
+      "target": "NDC",
+      "distance": 315,
+      "demand": 0.53,
+      "revenue": 2.6,
+      "cost": 2.3,
+      "cancelRate": 0.05,
+      "co2": 1.69
+    },
+    {
+      "source": "NDC",
+      "target": "BOM",
+      "distance": 277,
+      "demand": 0.57,
+      "revenue": 2.9,
+      "cost": 2.3,
+      "cancelRate": 0.09,
+      "co2": 1.26
+    },
+    {
+      "source": "BLR",
+      "target": "COK",
+      "distance": 265,
+      "demand": 0.53,
+      "revenue": 2.2,
+      "cost": 2.1,
+      "cancelRate": 0.068,
+      "co2": 1.57
+    },
+    {
+      "source": "COK",
+      "target": "BLR",
+      "distance": 264,
+      "demand": 0.5,
+      "revenue": 2.6,
+      "cost": 1.9,
+      "cancelRate": 0.025,
+      "co2": 1.46
+    },
+    {
+      "source": "BLR",
+      "target": "TRV",
+      "distance": 627,
+      "demand": 0.63,
+      "revenue": 4.9,
+      "cost": 3.6,
+      "cancelRate": 0.051,
+      "co2": 2.97
+    },
+    {
+      "source": "TRV",
+      "target": "BLR",
+      "distance": 526,
+      "demand": 0.61,
+      "revenue": 4.2,
+      "cost": 3.4,
+      "cancelRate": 0.042,
+      "co2": 2.4
+    },
+    {
+      "source": "BLR",
+      "target": "IXM",
+      "distance": 296,
+      "demand": 0.51,
+      "revenue": 2.6,
+      "cost": 2.6,
+      "cancelRate": 0.028,
+      "co2": 1.64
+    },
+    {
+      "source": "IXM",
+      "target": "BLR",
+      "distance": 298,
+      "demand": 0.7,
+      "revenue": 3.0,
+      "cost": 2.5,
+      "cancelRate": 0.09,
+      "co2": 1.31
+    },
+    {
+      "source": "BLR",
+      "target": "TRZ",
+      "distance": 335,
+      "demand": 0.8,
+      "revenue": 3.9,
+      "cost": 2.9,
+      "cancelRate": 0.026,
+      "co2": 1.8
+    },
+    {
+      "source": "TRZ",
+      "target": "BLR",
+      "distance": 326,
+      "demand": 0.75,
+      "revenue": 3.0,
+      "cost": 2.1,
+      "cancelRate": 0.058,
+      "co2": 1.88
+    },
+    {
+      "source": "BLR",
+      "target": "VGA",
+      "distance": 392,
+      "demand": 0.75,
+      "revenue": 4.1,
+      "cost": 3.4,
+      "cancelRate": 0.056,
+      "co2": 1.66
+    },
+    {
+      "source": "VGA",
+      "target": "BLR",
+      "distance": 335,
+      "demand": 0.52,
+      "revenue": 3.3,
+      "cost": 2.5,
+      "cancelRate": 0.059,
+      "co2": 1.59
+    },
+    {
+      "source": "BLR",
+      "target": "VTZ",
+      "distance": 823,
+      "demand": 0.55,
+      "revenue": 6.2,
+      "cost": 5.2,
+      "cancelRate": 0.07,
+      "co2": 4.08
+    },
+    {
+      "source": "VTZ",
+      "target": "BLR",
+      "distance": 750,
+      "demand": 0.59,
+      "revenue": 7.1,
+      "cost": 5.3,
+      "cancelRate": 0.042,
+      "co2": 3.11
+    },
+    {
+      "source": "BLR",
+      "target": "IXE",
+      "distance": 656,
+      "demand": 0.74,
+      "revenue": 7.3,
+      "cost": 6.2,
+      "cancelRate": 0.065,
+      "co2": 2.86
+    },
+    {
+      "source": "IXE",
+      "target": "BLR",
+      "distance": 668,
+      "demand": 0.79,
+      "revenue": 7.7,
+      "cost": 5.2,
+      "cancelRate": 0.029,
+      "co2": 2.88
+    },
+    {
+      "source": "BLR",
+      "target": "HBX",
+      "distance": 400,
+      "demand": 0.56,
+      "revenue": 3.3,
+      "cost": 3.1,
+      "cancelRate": 0.056,
+      "co2": 1.83
+    },
+    {
+      "source": "HBX",
+      "target": "BLR",
+      "distance": 346,
+      "demand": 0.48,
+      "revenue": 3.5,
+      "cost": 2.9,
+      "cancelRate": 0.064,
+      "co2": 1.81
+    },
+    {
+      "source": "BLR",
+      "target": "IXG",
+      "distance": 275,
+      "demand": 0.68,
+      "revenue": 3.1,
+      "cost": 2.2,
+      "cancelRate": 0.066,
+      "co2": 1.5
+    },
+    {
+      "source": "IXG",
+      "target": "BLR",
+      "distance": 315,
+      "demand": 0.66,
+      "revenue": 3.1,
+      "cost": 2.7,
+      "cancelRate": 0.022,
+      "co2": 1.29
+    },
+    {
+      "source": "BLR",
+      "target": "TIR",
+      "distance": 816,
+      "demand": 0.77,
+      "revenue": 7.3,
+      "cost": 5.7,
+      "cancelRate": 0.063,
+      "co2": 3.31
+    },
+    {
+      "source": "TIR",
+      "target": "BLR",
+      "distance": 864,
+      "demand": 0.76,
+      "revenue": 9.0,
+      "cost": 6.6,
+      "cancelRate": 0.037,
+      "co2": 4.85
+    },
+    {
+      "source": "BLR",
+      "target": "RJA",
+      "distance": 562,
+      "demand": 0.6,
+      "revenue": 4.4,
+      "cost": 3.6,
+      "cancelRate": 0.054,
+      "co2": 2.48
+    },
+    {
+      "source": "RJA",
+      "target": "BLR",
+      "distance": 592,
+      "demand": 0.66,
+      "revenue": 6.1,
+      "cost": 5.2,
+      "cancelRate": 0.08,
+      "co2": 3.52
+    },
+    {
+      "source": "DEL",
+      "target": "LKO",
+      "distance": 334,
+      "demand": 0.77,
+      "revenue": 2.9,
+      "cost": 2.0,
+      "cancelRate": 0.029,
+      "co2": 1.64
+    },
+    {
+      "source": "LKO",
+      "target": "DEL",
+      "distance": 303,
+      "demand": 0.5,
+      "revenue": 3.1,
+      "cost": 3.0,
+      "cancelRate": 0.049,
+      "co2": 1.8
+    },
+    {
+      "source": "DEL",
+      "target": "ATQ",
+      "distance": 394,
+      "demand": 0.78,
+      "revenue": 4.3,
+      "cost": 3.0,
+      "cancelRate": 0.031,
+      "co2": 2.36
+    },
+    {
+      "source": "ATQ",
+      "target": "DEL",
+      "distance": 391,
+      "demand": 0.61,
+      "revenue": 3.6,
+      "cost": 2.7,
+      "cancelRate": 0.048,
+      "co2": 1.92
+    },
+    {
+      "source": "DEL",
+      "target": "JAI",
+      "distance": 433,
+      "demand": 0.58,
+      "revenue": 3.3,
+      "cost": 2.8,
+      "cancelRate": 0.082,
+      "co2": 2.3
+    },
+    {
+      "source": "JAI",
+      "target": "DEL",
+      "distance": 449,
+      "demand": 0.61,
+      "revenue": 4.7,
+      "cost": 3.8,
+      "cancelRate": 0.082,
+      "co2": 2.45
+    },
+    {
+      "source": "DEL",
+      "target": "UDR",
+      "distance": 600,
+      "demand": 0.63,
+      "revenue": 5.8,
+      "cost": 4.3,
+      "cancelRate": 0.059,
+      "co2": 2.49
+    },
+    {
+      "source": "UDR",
+      "target": "DEL",
+      "distance": 644,
+      "demand": 0.63,
+      "revenue": 5.5,
+      "cost": 5.2,
+      "cancelRate": 0.068,
+      "co2": 2.73
+    },
+    {
+      "source": "DEL",
+      "target": "IDR",
+      "distance": 317,
+      "demand": 0.64,
+      "revenue": 2.8,
+      "cost": 2.6,
+      "cancelRate": 0.073,
+      "co2": 1.39
+    },
+    {
+      "source": "IDR",
+      "target": "DEL",
+      "distance": 299,
+      "demand": 0.63,
+      "revenue": 2.3,
+      "cost": 1.7,
+      "cancelRate": 0.043,
+      "co2": 1.48
+    },
+    {
+      "source": "DEL",
+      "target": "SXR",
+      "distance": 719,
+      "demand": 0.55,
+      "revenue": 5.6,
+      "cost": 5.4,
+      "cancelRate": 0.042,
+      "co2": 3.44
+    },
+    {
+      "source": "SXR",
+      "target": "DEL",
+      "distance": 713,
+      "demand": 0.67,
+      "revenue": 7.0,
+      "cost": 5.7,
+      "cancelRate": 0.056,
+      "co2": 3.55
+    },
+    {
+      "source": "DEL",
+      "target": "IXJ",
+      "distance": 825,
+      "demand": 0.6,
+      "revenue": 7.3,
+      "cost": 6.3,
+      "cancelRate": 0.089,
+      "co2": 4.26
+    },
+    {
+      "source": "IXJ",
+      "target": "DEL",
+      "distance": 811,
+      "demand": 0.73,
+      "revenue": 8.5,
+      "cost": 5.8,
+      "cancelRate": 0.053,
+      "co2": 4.81
+    },
+    {
+      "source": "DEL",
+      "target": "IXC",
+      "distance": 827,
+      "demand": 0.7,
+      "revenue": 8.3,
+      "cost": 5.9,
+      "cancelRate": 0.064,
+      "co2": 4.33
+    },
+    {
+      "source": "IXC",
+      "target": "DEL",
+      "distance": 736,
+      "demand": 0.74,
+      "revenue": 7.7,
+      "cost": 5.2,
+      "cancelRate": 0.086,
+      "co2": 3.11
+    },
+    {
+      "source": "DEL",
+      "target": "DHM",
+      "distance": 215,
+      "demand": 0.65,
+      "revenue": 2.0,
+      "cost": 1.5,
+      "cancelRate": 0.055,
+      "co2": 1.13
+    },
+    {
+      "source": "DHM",
+      "target": "DEL",
+      "distance": 234,
+      "demand": 0.62,
+      "revenue": 2.4,
+      "cost": 2.1,
+      "cancelRate": 0.056,
+      "co2": 1.2
+    },
+    {
+      "source": "DEL",
+      "target": "GWL",
+      "distance": 856,
+      "demand": 0.67,
+      "revenue": 9.5,
+      "cost": 7.6,
+      "cancelRate": 0.057,
+      "co2": 4.36
+    },
+    {
+      "source": "GWL",
+      "target": "DEL",
+      "distance": 943,
+      "demand": 0.69,
+      "revenue": 9.7,
+      "cost": 8.4,
+      "cancelRate": 0.039,
+      "co2": 4.68
+    },
+    {
+      "source": "DEL",
+      "target": "SLV",
+      "distance": 434,
+      "demand": 0.6,
+      "revenue": 4.6,
+      "cost": 4.4,
+      "cancelRate": 0.074,
+      "co2": 2.35
+    },
+    {
+      "source": "SLV",
+      "target": "DEL",
+      "distance": 451,
+      "demand": 0.69,
+      "revenue": 4.3,
+      "cost": 3.5,
+      "cancelRate": 0.085,
+      "co2": 2.45
+    },
+    {
+      "source": "DEL",
+      "target": "BUP",
+      "distance": 511,
+      "demand": 0.54,
+      "revenue": 4.4,
+      "cost": 4.3,
+      "cancelRate": 0.077,
+      "co2": 3.02
+    },
+    {
+      "source": "BUP",
+      "target": "DEL",
+      "distance": 473,
+      "demand": 0.73,
+      "revenue": 4.3,
+      "cost": 3.6,
+      "cancelRate": 0.044,
+      "co2": 2.31
+    },
+    {
+      "source": "CCU",
+      "target": "RPR",
+      "distance": 436,
+      "demand": 0.76,
+      "revenue": 4.9,
+      "cost": 3.5,
+      "cancelRate": 0.059,
+      "co2": 1.98
+    },
+    {
+      "source": "RPR",
+      "target": "CCU",
+      "distance": 484,
+      "demand": 0.49,
+      "revenue": 3.8,
+      "cost": 2.9,
+      "cancelRate": 0.083,
+      "co2": 2.16
+    },
+    {
+      "source": "CCU",
+      "target": "BHO",
+      "distance": 430,
+      "demand": 0.52,
+      "revenue": 4.1,
+      "cost": 3.2,
+      "cancelRate": 0.074,
+      "co2": 1.73
+    },
+    {
+      "source": "BHO",
+      "target": "CCU",
+      "distance": 476,
+      "demand": 0.64,
+      "revenue": 4.3,
+      "cost": 4.0,
+      "cancelRate": 0.081,
+      "co2": 2.36
+    },
+    {
+      "source": "CCU",
+      "target": "PAT",
+      "distance": 387,
+      "demand": 0.76,
+      "revenue": 3.6,
+      "cost": 2.4,
+      "cancelRate": 0.074,
+      "co2": 2.05
+    },
+    {
+      "source": "PAT",
+      "target": "CCU",
+      "distance": 423,
+      "demand": 0.53,
+      "revenue": 4.3,
+      "cost": 3.2,
+      "cancelRate": 0.085,
+      "co2": 2.05
+    },
+    {
+      "source": "CCU",
+      "target": "RNC",
+      "distance": 1146,
+      "demand": 0.56,
+      "revenue": 12.3,
+      "cost": 10.1,
+      "cancelRate": 0.055,
+      "co2": 6.73
+    },
+    {
+      "source": "RNC",
+      "target": "CCU",
+      "distance": 1147,
+      "demand": 0.79,
+      "revenue": 13.1,
+      "cost": 8.6,
+      "cancelRate": 0.06,
+      "co2": 4.83
+    },
+    {
+      "source": "CCU",
+      "target": "GAY",
+      "distance": 596,
+      "demand": 0.6,
+      "revenue": 5.6,
+      "cost": 4.7,
+      "cancelRate": 0.086,
+      "co2": 3.4
+    },
+    {
+      "source": "GAY",
+      "target": "CCU",
+      "distance": 510,
+      "demand": 0.61,
+      "revenue": 4.1,
+      "cost": 3.0,
+      "cancelRate": 0.052,
+      "co2": 2.3
+    },
+    {
+      "source": "CCU",
+      "target": "IXB",
+      "distance": 377,
+      "demand": 0.5,
+      "revenue": 3.1,
+      "cost": 2.8,
+      "cancelRate": 0.034,
+      "co2": 1.97
+    },
+    {
+      "source": "IXB",
+      "target": "CCU",
+      "distance": 383,
+      "demand": 0.67,
+      "revenue": 3.6,
+      "cost": 2.7,
+      "cancelRate": 0.048,
+      "co2": 1.6
+    },
+    {
+      "source": "CCU",
+      "target": "BBI",
+      "distance": 373,
+      "demand": 0.67,
+      "revenue": 2.9,
+      "cost": 2.3,
+      "cancelRate": 0.051,
+      "co2": 1.69
+    },
+    {
+      "source": "BBI",
+      "target": "CCU",
+      "distance": 349,
+      "demand": 0.57,
+      "revenue": 3.3,
+      "cost": 2.6,
+      "cancelRate": 0.045,
+      "co2": 1.56
+    },
+    {
+      "source": "CCU",
+      "target": "JRH",
+      "distance": 849,
+      "demand": 0.54,
+      "revenue": 7.4,
+      "cost": 6.3,
+      "cancelRate": 0.083,
+      "co2": 4.59
+    },
+    {
+      "source": "JRH",
+      "target": "CCU",
+      "distance": 815,
+      "demand": 0.56,
+      "revenue": 8.5,
+      "cost": 6.8,
+      "cancelRate": 0.063,
+      "co2": 3.62
+    },
+    {
+      "source": "CCU",
+      "target": "IXA",
+      "distance": 333,
+      "demand": 0.67,
+      "revenue": 3.7,
+      "cost": 2.9,
+      "cancelRate": 0.069,
+      "co2": 1.94
+    },
+    {
+      "source": "IXA",
+      "target": "CCU",
+      "distance": 356,
+      "demand": 0.72,
+      "revenue": 3.9,
+      "cost": 3.3,
+      "cancelRate": 0.068,
+      "co2": 1.85
+    },
+    {
+      "source": "CCU",
+      "target": "SHL",
+      "distance": 995,
+      "demand": 0.53,
+      "revenue": 9.5,
+      "cost": 7.2,
+      "cancelRate": 0.059,
+      "co2": 4.1
+    },
+    {
+      "source": "SHL",
+      "target": "CCU",
+      "distance": 1007,
+      "demand": 0.64,
+      "revenue": 9.7,
+      "cost": 7.2,
+      "cancelRate": 0.043,
+      "co2": 5.08
+    },
+    {
+      "source": "CCU",
+      "target": "DMU",
+      "distance": 333,
+      "demand": 0.74,
+      "revenue": 3.3,
+      "cost": 2.8,
+      "cancelRate": 0.051,
+      "co2": 1.37
+    },
+    {
+      "source": "DMU",
+      "target": "CCU",
+      "distance": 314,
+      "demand": 0.5,
+      "revenue": 2.8,
+      "cost": 2.5,
+      "cancelRate": 0.067,
+      "co2": 1.45
+    },
+    {
+      "source": "CCU",
+      "target": "TEZ",
+      "distance": 236,
+      "demand": 0.64,
+      "revenue": 2.4,
+      "cost": 2.0,
+      "cancelRate": 0.023,
+      "co2": 1.11
+    },
+    {
+      "source": "TEZ",
+      "target": "CCU",
+      "distance": 244,
+      "demand": 0.47,
+      "revenue": 2.5,
+      "cost": 1.9,
+      "cancelRate": 0.085,
+      "co2": 0.99
+    },
+    {
+      "source": "MAA",
+      "target": "IXZ",
+      "distance": 1399,
+      "demand": 0.56,
+      "revenue": 13.4,
+      "cost": 12.1,
+      "cancelRate": 0.087,
+      "co2": 6.64
+    },
+    {
+      "source": "IXZ",
+      "target": "MAA",
+      "distance": 1493,
+      "demand": 0.76,
+      "revenue": 17.1,
+      "cost": 12.8,
+      "cancelRate": 0.026,
+      "co2": 8.85
+    },
+    {
+      "source": "LKO",
+      "target": "CCU",
+      "distance": 1053,
+      "demand": 0.43,
+      "revenue": 10.1,
+      "cost": 8.2,
+      "cancelRate": 0.089,
+      "co2": 5.04
+    },
+    {
+      "source": "CCU",
+      "target": "LKO",
+      "distance": 907,
+      "demand": 0.94,
+      "revenue": 10.9,
+      "cost": 8.4,
+      "cancelRate": 0.088,
+      "co2": 4.47
+    },
+    {
+      "source": "LKO",
+      "target": "BOM",
+      "distance": 1232,
+      "demand": 0.6,
+      "revenue": 10.9,
+      "cost": 8.4,
+      "cancelRate": 0.052,
+      "co2": 5.31
+    },
+    {
+      "source": "BOM",
+      "target": "LKO",
+      "distance": 1106,
+      "demand": 0.88,
+      "revenue": 12.7,
+      "cost": 8.1,
+      "cancelRate": 0.066,
+      "co2": 5.79
+    },
+    {
+      "source": "LKO",
+      "target": "BLR",
+      "distance": 2066,
+      "demand": 0.88,
+      "revenue": 19.6,
+      "cost": 12.6,
+      "cancelRate": 0.062,
+      "co2": 10.11
+    },
+    {
+      "source": "BLR",
+      "target": "LKO",
+      "distance": 1965,
+      "demand": 0.87,
+      "revenue": 18.6,
+      "cost": 11.9,
+      "cancelRate": 0.051,
+      "co2": 9.98
+    },
+    {
+      "source": "ATQ",
+      "target": "BOM",
+      "distance": 1482,
+      "demand": 0.82,
+      "revenue": 13.1,
+      "cost": 11.3,
+      "cancelRate": 0.036,
+      "co2": 8.64
+    },
+    {
+      "source": "BOM",
+      "target": "ATQ",
+      "distance": 1431,
+      "demand": 0.7,
+      "revenue": 15.2,
+      "cost": 13.2,
+      "cancelRate": 0.037,
+      "co2": 8.23
+    },
+    {
+      "source": "JAI",
+      "target": "BOM",
+      "distance": 1009,
+      "demand": 0.66,
+      "revenue": 9.3,
+      "cost": 7.0,
+      "cancelRate": 0.059,
+      "co2": 5.23
+    },
+    {
+      "source": "BOM",
+      "target": "JAI",
+      "distance": 963,
+      "demand": 0.46,
+      "revenue": 8.8,
+      "cost": 8.0,
+      "cancelRate": 0.023,
+      "co2": 4.52
+    },
+    {
+      "source": "UDR",
+      "target": "BOM",
+      "distance": 638,
+      "demand": 0.58,
+      "revenue": 5.9,
+      "cost": 5.2,
+      "cancelRate": 0.049,
+      "co2": 2.93
+    },
+    {
+      "source": "BOM",
+      "target": "UDR",
+      "distance": 581,
+      "demand": 0.67,
+      "revenue": 5.0,
+      "cost": 3.7,
+      "cancelRate": 0.08,
+      "co2": 2.49
+    },
+    {
+      "source": "IDR",
+      "target": "BOM",
+      "distance": 506,
+      "demand": 0.38,
+      "revenue": 4.1,
+      "cost": 3.7,
+      "cancelRate": 0.057,
+      "co2": 2.42
+    },
+    {
+      "source": "BOM",
+      "target": "IDR",
+      "distance": 485,
+      "demand": 0.55,
+      "revenue": 3.7,
+      "cost": 3.1,
+      "cancelRate": 0.046,
+      "co2": 2.46
+    },
+    {
+      "source": "PAT",
+      "target": "DEL",
+      "distance": 1066,
+      "demand": 0.38,
+      "revenue": 8.4,
+      "cost": 8.1,
+      "cancelRate": 0.023,
+      "co2": 4.42
+    },
+    {
+      "source": "DEL",
+      "target": "PAT",
+      "distance": 1061,
+      "demand": 0.7,
+      "revenue": 10.9,
+      "cost": 8.0,
+      "cancelRate": 0.035,
+      "co2": 6.17
+    },
+    {
+      "source": "BBI",
+      "target": "BLR",
+      "distance": 1124,
+      "demand": 0.9,
+      "revenue": 10.6,
+      "cost": 7.1,
+      "cancelRate": 0.072,
+      "co2": 6.17
+    },
+    {
+      "source": "BLR",
+      "target": "BBI",
+      "distance": 1230,
+      "demand": 0.9,
+      "revenue": 13.9,
+      "cost": 10.7,
+      "cancelRate": 0.048,
+      "co2": 5.51
+    },
+    {
+      "source": "BBI",
+      "target": "HYD",
+      "distance": 935,
+      "demand": 0.52,
+      "revenue": 8.2,
+      "cost": 7.4,
+      "cancelRate": 0.042,
+      "co2": 4.41
+    },
+    {
+      "source": "HYD",
+      "target": "BBI",
+      "distance": 1044,
+      "demand": 0.63,
+      "revenue": 10.9,
+      "cost": 9.5,
+      "cancelRate": 0.073,
+      "co2": 4.85
+    },
+    {
+      "source": "GAU",
+      "target": "DEL",
+      "distance": 1533,
+      "demand": 0.54,
+      "revenue": 11.5,
+      "cost": 10.9,
+      "cancelRate": 0.072,
+      "co2": 6.18
+    },
+    {
+      "source": "DEL",
+      "target": "GAU",
+      "distance": 1647,
+      "demand": 0.7,
+      "revenue": 17.2,
+      "cost": 12.9,
+      "cancelRate": 0.034,
+      "co2": 7.35
+    },
+    {
+      "source": "IXB",
+      "target": "DEL",
+      "distance": 1318,
+      "demand": 0.5,
+      "revenue": 11.8,
+      "cost": 11.6,
+      "cancelRate": 0.044,
+      "co2": 7.29
+    },
+    {
+      "source": "DEL",
+      "target": "IXB",
+      "distance": 1297,
+      "demand": 0.78,
+      "revenue": 14.2,
+      "cost": 10.7,
+      "cancelRate": 0.071,
+      "co2": 6.1
+    },
+    {
+      "source": "COK",
+      "target": "BOM",
+      "distance": 965,
+      "demand": 0.68,
+      "revenue": 8.2,
+      "cost": 7.3,
+      "cancelRate": 0.089,
+      "co2": 5.71
+    },
+    {
+      "source": "BOM",
+      "target": "COK",
+      "distance": 1045,
+      "demand": 0.85,
+      "revenue": 9.1,
+      "cost": 7.4,
+      "cancelRate": 0.023,
+      "co2": 4.19
+    },
+    {
+      "source": "COK",
+      "target": "MAA",
+      "distance": 492,
+      "demand": 0.73,
+      "revenue": 4.1,
+      "cost": 2.9,
+      "cancelRate": 0.035,
+      "co2": 2.41
+    },
+    {
+      "source": "MAA",
+      "target": "COK",
+      "distance": 483,
+      "demand": 0.73,
+      "revenue": 5.5,
+      "cost": 4.8,
+      "cancelRate": 0.066,
+      "co2": 1.95
+    },
+    {
+      "source": "TRV",
+      "target": "COK",
+      "distance": 221,
+      "demand": 0.6,
+      "revenue": 1.7,
+      "cost": 1.5,
+      "cancelRate": 0.058,
+      "co2": 1.01
+    },
+    {
+      "source": "COK",
+      "target": "TRV",
+      "distance": 220,
+      "demand": 0.77,
+      "revenue": 2.1,
+      "cost": 1.9,
+      "cancelRate": 0.033,
+      "co2": 1.28
+    },
+    {
+      "source": "IXZ",
+      "target": "CCU",
+      "distance": 1306,
+      "demand": 0.49,
+      "revenue": 12.0,
+      "cost": 9.8,
+      "cancelRate": 0.045,
+      "co2": 7.3
+    },
+    {
+      "source": "CCU",
+      "target": "IXZ",
+      "distance": 1191,
+      "demand": 0.93,
+      "revenue": 12.5,
+      "cost": 8.4,
+      "cancelRate": 0.069,
+      "co2": 5.48
+    },
+    {
+      "source": "VNS",
+      "target": "DEL",
+      "distance": 725,
+      "demand": 0.4,
+      "revenue": 7.1,
+      "cost": 6.9,
+      "cancelRate": 0.022,
+      "co2": 3.49
+    },
+    {
+      "source": "DEL",
+      "target": "VNS",
+      "distance": 663,
+      "demand": 0.64,
+      "revenue": 6.5,
+      "cost": 5.7,
+      "cancelRate": 0.026,
+      "co2": 3.77
+    },
+    {
+      "source": "VNS",
+      "target": "BOM",
+      "distance": 1523,
+      "demand": 0.55,
+      "revenue": 16.1,
+      "cost": 15.6,
+      "cancelRate": 0.083,
+      "co2": 8.89
+    },
+    {
+      "source": "BOM",
+      "target": "VNS",
+      "distance": 1400,
+      "demand": 0.89,
+      "revenue": 15.8,
+      "cost": 11.8,
+      "cancelRate": 0.039,
+      "co2": 8.19
+    },
+    {
+      "source": "VNS",
+      "target": "CCU",
+      "distance": 705,
+      "demand": 0.52,
+      "revenue": 6.4,
+      "cost": 5.8,
+      "cancelRate": 0.033,
+      "co2": 4.02
+    },
+    {
+      "source": "CCU",
+      "target": "VNS",
+      "distance": 614,
+      "demand": 0.47,
+      "revenue": 4.6,
+      "cost": 4.5,
+      "cancelRate": 0.077,
+      "co2": 3.6
+    },
+    {
+      "source": "RPR",
+      "target": "NAG",
+      "distance": 288,
+      "demand": 0.69,
+      "revenue": 2.8,
+      "cost": 2.5,
+      "cancelRate": 0.067,
+      "co2": 1.46
+    },
+    {
+      "source": "NAG",
+      "target": "RPR",
+      "distance": 293,
+      "demand": 0.79,
+      "revenue": 3.3,
+      "cost": 2.6,
+      "cancelRate": 0.025,
+      "co2": 1.61
+    },
+    {
+      "source": "RPR",
+      "target": "HYD",
+      "distance": 707,
+      "demand": 0.41,
+      "revenue": 5.4,
+      "cost": 4.3,
+      "cancelRate": 0.062,
+      "co2": 3.7
+    },
+    {
+      "source": "HYD",
+      "target": "RPR",
+      "distance": 744,
+      "demand": 0.93,
+      "revenue": 7.5,
+      "cost": 5.6,
+      "cancelRate": 0.075,
+      "co2": 3.65
+    },
+    {
+      "source": "NAG",
+      "target": "BLR",
+      "distance": 993,
+      "demand": 0.68,
+      "revenue": 9.1,
+      "cost": 6.6,
+      "cancelRate": 0.061,
+      "co2": 4.73
+    },
+    {
+      "source": "BLR",
+      "target": "NAG",
+      "distance": 1107,
+      "demand": 0.53,
+      "revenue": 9.0,
+      "cost": 6.8,
+      "cancelRate": 0.039,
+      "co2": 5.27
+    },
+    {
+      "source": "NAG",
+      "target": "CCU",
+      "distance": 1015,
+      "demand": 0.44,
+      "revenue": 8.3,
+      "cost": 7.2,
+      "cancelRate": 0.026,
+      "co2": 5.97
+    },
+    {
+      "source": "CCU",
+      "target": "NAG",
+      "distance": 949,
+      "demand": 0.81,
+      "revenue": 8.2,
+      "cost": 5.5,
+      "cancelRate": 0.05,
+      "co2": 4.86
+    },
+    {
+      "source": "IXC",
+      "target": "IXB",
+      "distance": 463,
+      "demand": 0.56,
+      "revenue": 3.6,
+      "cost": 3.1,
+      "cancelRate": 0.043,
+      "co2": 2.21
+    },
+    {
+      "source": "LKO",
+      "target": "IXB",
+      "distance": 1155,
+      "demand": 0.78,
+      "revenue": 11.9,
+      "cost": 10.4,
+      "cancelRate": 0.037,
+      "co2": 5.82
+    },
+    {
+      "source": "GWL",
+      "target": "RNC",
+      "distance": 600,
+      "demand": 0.53,
+      "revenue": 5.3,
+      "cost": 4.0,
+      "cancelRate": 0.05,
+      "co2": 2.91
+    },
+    {
+      "source": "SXR",
+      "target": "DMU",
+      "distance": 444,
+      "demand": 0.92,
+      "revenue": 5.1,
+      "cost": 3.7,
+      "cancelRate": 0.063,
+      "co2": 2.18
+    },
+    {
+      "source": "GOI",
+      "target": "ATQ",
+      "distance": 341,
+      "demand": 0.55,
+      "revenue": 3.2,
+      "cost": 3.0,
+      "cancelRate": 0.043,
+      "co2": 1.59
+    },
+    {
+      "source": "TIR",
+      "target": "IXU",
+      "distance": 1788,
+      "demand": 0.43,
+      "revenue": 14.2,
+      "cost": 14.5,
+      "cancelRate": 0.034,
+      "co2": 8.27
+    },
+    {
+      "source": "GAY",
+      "target": "JAI",
+      "distance": 938,
+      "demand": 0.73,
+      "revenue": 10.8,
+      "cost": 9.1,
+      "cancelRate": 0.043,
+      "co2": 4.28
+    },
+    {
+      "source": "DMU",
+      "target": "GAY",
+      "distance": 966,
+      "demand": 0.69,
+      "revenue": 9.6,
+      "cost": 7.8,
+      "cancelRate": 0.068,
+      "co2": 4.93
+    },
+    {
+      "source": "JDH",
+      "target": "DIB",
+      "distance": 1648,
+      "demand": 0.83,
+      "revenue": 18.9,
+      "cost": 12.5,
+      "cancelRate": 0.079,
+      "co2": 9.21
+    },
+    {
+      "source": "GWL",
+      "target": "IXJ",
+      "distance": 601,
+      "demand": 0.5,
+      "revenue": 5.6,
+      "cost": 5.2,
+      "cancelRate": 0.075,
+      "co2": 2.49
+    },
+    {
+      "source": "IXZ",
+      "target": "SXR",
+      "distance": 1462,
+      "demand": 0.65,
+      "revenue": 16.0,
+      "cost": 13.7,
+      "cancelRate": 0.058,
+      "co2": 8.16
+    },
+    {
+      "source": "PAT",
+      "target": "IXD",
+      "distance": 1977,
+      "demand": 0.73,
+      "revenue": 16.5,
+      "cost": 13.9,
+      "cancelRate": 0.066,
+      "co2": 9.31
+    },
+    {
+      "source": "IXA",
+      "target": "BBI",
+      "distance": 395,
+      "demand": 0.74,
+      "revenue": 4.1,
+      "cost": 3.6,
+      "cancelRate": 0.043,
+      "co2": 2.21
+    },
+    {
+      "source": "AMD",
+      "target": "DEL",
+      "distance": 477,
+      "demand": 0.66,
+      "revenue": 4.6,
+      "cost": 3.8,
+      "cancelRate": 0.06,
+      "co2": 2.33
+    },
+    {
+      "source": "GAY",
+      "target": "DIB",
+      "distance": 1949,
+      "demand": 0.76,
+      "revenue": 16.9,
+      "cost": 15.0,
+      "cancelRate": 0.054,
+      "co2": 8.95
+    },
+    {
+      "source": "RJA",
+      "target": "CCU",
+      "distance": 573,
+      "demand": 0.79,
+      "revenue": 5.4,
+      "cost": 4.0,
+      "cancelRate": 0.075,
+      "co2": 2.89
+    },
+    {
+      "source": "IDR",
+      "target": "SXR",
+      "distance": 493,
+      "demand": 0.77,
+      "revenue": 4.6,
+      "cost": 3.3,
+      "cancelRate": 0.077,
+      "co2": 2.08
+    },
+    {
+      "source": "BHJ",
+      "target": "UDR",
+      "distance": 1500,
+      "demand": 0.83,
+      "revenue": 17.8,
+      "cost": 14.3,
+      "cancelRate": 0.056,
+      "co2": 7.66
+    },
+    {
+      "source": "UDR",
+      "target": "IXE",
+      "distance": 1281,
+      "demand": 0.49,
+      "revenue": 10.8,
+      "cost": 8.7,
+      "cancelRate": 0.065,
+      "co2": 6.23
+    },
+    {
+      "source": "BOM",
+      "target": "HJR",
+      "distance": 1676,
+      "demand": 0.62,
+      "revenue": 15.2,
+      "cost": 10.8,
+      "cancelRate": 0.035,
+      "co2": 7.64
+    },
+    {
+      "source": "VNS",
+      "target": "TEZ",
+      "distance": 1761,
+      "demand": 0.41,
+      "revenue": 16.8,
+      "cost": 14.0,
+      "cancelRate": 0.043,
+      "co2": 8.66
+    },
+    {
+      "source": "RPR",
+      "target": "DHM",
+      "distance": 1309,
+      "demand": 0.73,
+      "revenue": 13.3,
+      "cost": 10.8,
+      "cancelRate": 0.061,
+      "co2": 6.15
+    },
+    {
+      "source": "BHJ",
+      "target": "DIB",
+      "distance": 1462,
+      "demand": 0.75,
+      "revenue": 16.1,
+      "cost": 14.0,
+      "cancelRate": 0.061,
+      "co2": 7.81
+    },
+    {
+      "source": "JAI",
+      "target": "PNQ",
+      "distance": 757,
+      "demand": 0.46,
+      "revenue": 7.0,
+      "cost": 6.3,
+      "cancelRate": 0.049,
+      "co2": 3.24
+    },
+    {
+      "source": "RNC",
+      "target": "IMF",
+      "distance": 678,
+      "demand": 0.67,
+      "revenue": 7.5,
+      "cost": 6.8,
+      "cancelRate": 0.032,
+      "co2": 2.94
+    },
+    {
+      "source": "LKO",
+      "target": "GOI",
+      "distance": 658,
+      "demand": 0.62,
+      "revenue": 5.1,
+      "cost": 4.1,
+      "cancelRate": 0.021,
+      "co2": 2.81
+    },
+    {
+      "source": "TIR",
+      "target": "RNC",
+      "distance": 1452,
+      "demand": 0.65,
+      "revenue": 14.6,
+      "cost": 11.6,
+      "cancelRate": 0.079,
+      "co2": 7.23
+    },
+    {
+      "source": "CCU",
+      "target": "HBX",
+      "distance": 384,
+      "demand": 0.48,
+      "revenue": 2.8,
+      "cost": 2.3,
+      "cancelRate": 0.04,
+      "co2": 2.14
+    },
+    {
+      "source": "HBX",
+      "target": "HJR",
+      "distance": 1982,
+      "demand": 0.68,
+      "revenue": 16.3,
+      "cost": 11.7,
+      "cancelRate": 0.074,
+      "co2": 11.19
+    },
+    {
+      "source": "PAT",
+      "target": "STV",
+      "distance": 2086,
+      "demand": 0.81,
+      "revenue": 20.7,
+      "cost": 14.5,
+      "cancelRate": 0.05,
+      "co2": 11.41
+    },
+    {
+      "source": "IXA",
+      "target": "BKB",
+      "distance": 773,
+      "demand": 0.95,
+      "revenue": 8.2,
+      "cost": 5.6,
+      "cancelRate": 0.077,
+      "co2": 3.77
+    },
+    {
+      "source": "PNQ",
+      "target": "SHL",
+      "distance": 1859,
+      "demand": 0.84,
+      "revenue": 19.7,
+      "cost": 14.1,
+      "cancelRate": 0.07,
+      "co2": 9.79
+    },
+    {
+      "source": "TRV",
+      "target": "BBI",
+      "distance": 618,
+      "demand": 0.84,
+      "revenue": 7.1,
+      "cost": 5.4,
+      "cancelRate": 0.057,
+      "co2": 3.21
+    },
+    {
+      "source": "TRV",
+      "target": "JAI",
+      "distance": 1669,
+      "demand": 0.69,
+      "revenue": 18.8,
+      "cost": 15.0,
+      "cancelRate": 0.083,
+      "co2": 9.4
+    },
+    {
+      "source": "GOI",
+      "target": "BKB",
+      "distance": 1875,
+      "demand": 0.39,
+      "revenue": 14.3,
+      "cost": 13.9,
+      "cancelRate": 0.069,
+      "co2": 8.0
+    },
+    {
+      "source": "COK",
+      "target": "VNS",
+      "distance": 1022,
+      "demand": 0.81,
+      "revenue": 11.0,
+      "cost": 8.3,
+      "cancelRate": 0.06,
+      "co2": 4.64
+    },
+    {
+      "source": "IXB",
+      "target": "RNC",
+      "distance": 1121,
+      "demand": 0.83,
+      "revenue": 12.6,
+      "cost": 9.2,
+      "cancelRate": 0.072,
+      "co2": 6.04
+    },
+    {
+      "source": "NDC",
+      "target": "PAT",
+      "distance": 1342,
+      "demand": 0.55,
+      "revenue": 9.9,
+      "cost": 9.1,
+      "cancelRate": 0.071,
+      "co2": 7.33
+    },
+    {
+      "source": "DIB",
+      "target": "JRH",
+      "distance": 1725,
+      "demand": 0.86,
+      "revenue": 19.8,
+      "cost": 14.3,
+      "cancelRate": 0.088,
+      "co2": 9.75
+    },
+    {
+      "source": "IXJ",
+      "target": "BHO",
+      "distance": 1024,
+      "demand": 0.55,
+      "revenue": 9.5,
+      "cost": 8.3,
+      "cancelRate": 0.054,
+      "co2": 4.8
+    },
+    {
+      "source": "GWL",
+      "target": "BKB",
+      "distance": 363,
+      "demand": 0.73,
+      "revenue": 4.0,
+      "cost": 2.7,
+      "cancelRate": 0.085,
+      "co2": 1.57
+    },
+    {
+      "source": "DIB",
+      "target": "DEL",
+      "distance": 1106,
+      "demand": 0.76,
+      "revenue": 9.5,
+      "cost": 7.7,
+      "cancelRate": 0.031,
+      "co2": 6.49
+    },
+    {
+      "source": "PAT",
+      "target": "RPR",
+      "distance": 456,
+      "demand": 0.89,
+      "revenue": 4.2,
+      "cost": 3.0,
+      "cancelRate": 0.041,
+      "co2": 2.46
+    },
+    {
+      "source": "VTZ",
+      "target": "IMF",
+      "distance": 1508,
+      "demand": 0.41,
+      "revenue": 11.3,
+      "cost": 9.1,
+      "cancelRate": 0.062,
+      "co2": 7.6
+    },
+    {
+      "source": "IXD",
+      "target": "UDR",
+      "distance": 1823,
+      "demand": 0.87,
+      "revenue": 20.3,
+      "cost": 14.9,
+      "cancelRate": 0.036,
+      "co2": 7.62
+    },
+    {
+      "source": "TEZ",
+      "target": "AMD",
+      "distance": 492,
+      "demand": 0.88,
+      "revenue": 4.5,
+      "cost": 3.5,
+      "cancelRate": 0.073,
+      "co2": 2.1
+    },
+    {
+      "source": "GWL",
+      "target": "COK",
+      "distance": 443,
+      "demand": 0.36,
+      "revenue": 3.8,
+      "cost": 3.5,
+      "cancelRate": 0.071,
+      "co2": 2.33
+    },
+    {
+      "source": "COK",
+      "target": "RJA",
+      "distance": 1170,
+      "demand": 0.62,
+      "revenue": 9.8,
+      "cost": 9.0,
+      "cancelRate": 0.03,
+      "co2": 4.97
+    },
+    {
+      "source": "JDH",
+      "target": "RNC",
+      "distance": 1113,
+      "demand": 0.54,
+      "revenue": 8.7,
+      "cost": 7.0,
+      "cancelRate": 0.026,
+      "co2": 5.69
+    },
+    {
+      "source": "IXZ",
+      "target": "JDH",
+      "distance": 1478,
+      "demand": 0.91,
+      "revenue": 13.0,
+      "cost": 10.4,
+      "cancelRate": 0.081,
+      "co2": 6.52
+    },
+    {
+      "source": "IXZ",
+      "target": "IXC",
+      "distance": 720,
+      "demand": 0.53,
+      "revenue": 5.4,
+      "cost": 5.2,
+      "cancelRate": 0.087,
+      "co2": 3.59
+    },
+    {
+      "source": "PNQ",
+      "target": "NAG",
+      "distance": 1360,
+      "demand": 0.39,
+      "revenue": 12.9,
+      "cost": 10.3,
+      "cancelRate": 0.045,
+      "co2": 6.3
+    },
+    {
+      "source": "RNC",
+      "target": "IXU",
+      "distance": 1441,
+      "demand": 0.68,
+      "revenue": 12.2,
+      "cost": 9.7,
+      "cancelRate": 0.089,
+      "co2": 5.97
+    },
+    {
+      "source": "IXG",
+      "target": "MAA",
+      "distance": 312,
+      "demand": 0.37,
+      "revenue": 2.2,
+      "cost": 2.2,
+      "cancelRate": 0.055,
+      "co2": 1.64
+    },
+    {
+      "source": "IXC",
+      "target": "SHL",
+      "distance": 1132,
+      "demand": 0.59,
+      "revenue": 11.0,
+      "cost": 9.3,
+      "cancelRate": 0.031,
+      "co2": 4.72
+    },
+    {
+      "source": "CCU",
+      "target": "IXC",
+      "distance": 784,
+      "demand": 0.44,
+      "revenue": 6.3,
+      "cost": 5.8,
+      "cancelRate": 0.073,
+      "co2": 4.15
+    },
+    {
+      "source": "IXA",
+      "target": "MAA",
+      "distance": 972,
+      "demand": 0.79,
+      "revenue": 11.0,
+      "cost": 7.4,
+      "cancelRate": 0.026,
+      "co2": 4.73
+    },
+    {
+      "source": "DIB",
+      "target": "BBI",
+      "distance": 1408,
+      "demand": 0.75,
+      "revenue": 14.7,
+      "cost": 10.4,
+      "cancelRate": 0.021,
+      "co2": 6.02
+    },
+    {
+      "source": "DEL",
+      "target": "TRV",
+      "distance": 1435,
+      "demand": 0.66,
+      "revenue": 15.1,
+      "cost": 13.0,
+      "cancelRate": 0.032,
+      "co2": 6.11
+    },
+    {
+      "source": "SHL",
+      "target": "IXU",
+      "distance": 890,
+      "demand": 0.42,
+      "revenue": 8.6,
+      "cost": 7.5,
+      "cancelRate": 0.05,
+      "co2": 4.49
+    }
+  ]
+}
